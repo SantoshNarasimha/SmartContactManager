@@ -1,5 +1,5 @@
 # Smart Contact Manager
-### A Secure & Intelligent Personal Contact Management Platform
+### Personal Contact Management Platform
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-17-orange?logo=openjdk" />
